@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="info-panel">
+      <h1>Contacto</h1>
+      <p class="subtitle">¿Tienes un proyecto en mente? Escríbenos.</p>
+
+      <ul class="info-list">
+        <li>
+          <i class="fas fa-map-marker-alt icon"></i>
+          <span>Av. Reforma 123, CDMX</span>
+        </li>
+        <li>
+          <i class="fas fa-envelope icon"></i>
+          <span>hola@ejemplo.com</span>
+        </li>
+        <li>
+          <i class="fas fa-phone icon"></i>
+          <span>+52 55 1234 5678</span>
+        </li>
+      </ul>
+    </div>
+
+    <form class="form-panel" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <input type="text" id="nombre" placeholder="Nombre" />
+          <i class="fas fa-user"></i>
+          <span class="error-msg" id="nombreError"></span>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Email" />
+          <i class="fas fa-envelope"></i>
+          <span class="error-msg" id="emailError"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <input type="tel" id="telefono" placeholder="Teléfono (opcional)" />
+          <i class="fas fa-phone"></i>
+          <span class="error-msg" id="telefonoError"></span>
+        </div>
+        <div class="form-group">
+          <input type="text" id="asunto" placeholder="Asunto" />
+          <i class="fas fa-tag"></i>
+          <span class="error-msg" id="asuntoError"></span>
+        </div>
+      </div>
+
+      <div class="form-group full">
+        <textarea id="mensaje" placeholder="Tu mensaje..." rows="5"></textarea>
+        <i class="fas fa-comment"></i>
+        <span class="error-msg" id="mensajeError"></span>
+      </div>
+
+      <button type="submit" class="btn-submit">
+        Enviar mensaje <i class="fas fa-paper-plane"></i>
+      </button>
+
+      <div class="success-msg" id="successMsg" hidden>
+        <i class="fas fa-check-circle"></i>
+        ¡Mensaje enviado con éxito! Te responderemos pronto.
+      </div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>   

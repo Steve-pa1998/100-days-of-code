@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coming Soon</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="content">
+      <span class="badge">Próximamente</span>
+      <h1 class="title">Algo increíble está por llegar</h1>
+      <p class="subtitle">Estamos trabajando en algo grande. Sé el primero en enterarte.</p>
+
+      <div class="countdown" id="countdown">
+        <div class="time-box">
+          <span class="time-value" id="days">00</span>
+          <span class="time-label">Días</span>
+        </div>
+        <div class="time-box">
+          <span class="time-value" id="hours">00</span>
+          <span class="time-label">Horas</span>
+        </div>
+        <div class="time-box">
+          <span class="time-value" id="minutes">00</span>
+          <span class="time-label">Min</span>
+        </div>
+        <div class="time-box">
+          <span class="time-value" id="seconds">00</span>
+          <span class="time-label">Seg</span>
+        </div>
+      </div>
+
+      <form class="notify-form" id="notifyForm">
+        <input type="email" id="notifyEmail" placeholder="tu@email.com" required />
+        <button type="submit">
+          <i class="fas fa-bell"></i> Avisarme
+        </button>
+      </form>
+
+      <p class="notify-msg" id="notifyMsg" hidden>
+        <i class="fas fa-check-circle"></i> ¡Listo! Te avisaremos.
+      </p>
+
+      <div class="socials">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>   

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="info-panel">
+      <h1>Contacto</h1>
+      <p class="subtitle">¿Tienes un proyecto en mente? Escríbenos.</p>
+
+      <ul class="info-list">
+        <li>
+          <i class="fas fa-map-marker-alt icon"></i>
+          <span>Av. Reforma 123, CDMX</span>
+        </li>
+        <li>
+          <i class="fas fa-envelope icon"></i>
+          <span>hola@ejemplo.com</span>
+        </li>
+        <li>
+          <i class="fas fa-phone icon"></i>
+          <span>+52 55 1234 5678</span>
+        </li>
+      </ul>
+    </div>
+
+    <form class="form-panel" id="contactForm">
+      <div class="form-row">
+        <div class="form-group">
+          <input type="text" id="nombre" placeholder="Nombre" required />
+          <i class="fas fa-user"></i>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Email" required />
+          <i class="fas fa-envelope"></i>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <input type="tel" id="telefono" placeholder="Teléfono" />
+          <i class="fas fa-phone"></i>
+        </div>
+        <div class="form-group">
+          <input type="text" id="asunto" placeholder="Asunto" required />
+          <i class="fas fa-tag"></i>
+        </div>
+      </div>
+
+      <div class="form-group full">
+        <textarea id="mensaje" placeholder="Tu mensaje..." rows="5" required></textarea>
+        <i class="fas fa-comment"></i>
+      </div>
+
+      <button type="submit" class="btn-submit">
+        Enviar mensaje <i class="fas fa-paper-plane"></i>
+      </button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>   

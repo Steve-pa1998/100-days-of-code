@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing Cards</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Planes y precios</h1>
+    <p class="subtitle">Elige el plan que mejor se adapte a ti</p>
+
+    <div class="cards">
+      <!-- Básico -->
+      <div class="card">
+        <h2>Básico</h2>
+        <div class="price">
+          <span class="currency">$</span>
+          <span class="amount">9</span>
+          <span class="period">/mes</span>
+        </div>
+        <ul class="features">
+          <li><i class="fas fa-check"></i> 1 proyecto</li>
+          <li><i class="fas fa-check"></i> 5 GB almacenamiento</li>
+          <li><i class="fas fa-check"></i> Soporte por email</li>
+          <li class="disabled"><i class="fas fa-times"></i> SSL incluido</li>
+          <li class="disabled"><i class="fas fa-times"></i> Dominio personalizado</li>
+        </ul>
+        <button class="btn btn-outline">Elegir plan</button>
+      </div>
+
+      <!-- Pro (destacado) -->
+      <div class="card featured">
+        <span class="badge">Más popular</span>
+        <h2>Pro</h2>
+        <div class="price">
+          <span class="currency">$</span>
+          <span class="amount">29</span>
+          <span class="period">/mes</span>
+        </div>
+        <ul class="features">
+          <li><i class="fas fa-check"></i> 10 proyectos</li>
+          <li><i class="fas fa-check"></i> 50 GB almacenamiento</li>
+          <li><i class="fas fa-check"></i> Soporte prioritario</li>
+          <li><i class="fas fa-check"></i> SSL incluido</li>
+          <li class="disabled"><i class="fas fa-times"></i> Dominio personalizado</li>
+        </ul>
+        <button class="btn btn-primary">Elegir plan</button>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="card">
+        <h2>Enterprise</h2>
+        <div class="price">
+          <span class="currency">$</span>
+          <span class="amount">79</span>
+          <span class="period">/mes</span>
+        </div>
+        <ul class="features">
+          <li><i class="fas fa-check"></i> Proyectos ilimitados</li>
+          <li><i class="fas fa-check"></i> 500 GB almacenamiento</li>
+          <li><i class="fas fa-check"></i> Soporte 24/7</li>
+          <li><i class="fas fa-check"></i> SSL incluido</li>
+          <li><i class="fas fa-check"></i> Dominio personalizado</li>
+        </ul>
+        <button class="btn btn-outline">Elegir plan</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>   

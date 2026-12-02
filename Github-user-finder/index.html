@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub User Finder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">🐙 GitHub User Finder</h1>
+    <p class="subtitle">Busca un usuario de GitHub por su username</p>
+
+    <form class="search-form" id="searchForm">
+      <input type="text" id="searchInput" placeholder="Ej: octocat, torvalds..." required />
+      <button type="submit"><i class="fas fa-search"></i> Buscar</button>
+    </form>
+
+    <div class="loading" id="loading" hidden>
+      <i class="fas fa-spinner fa-spin"></i> Buscando...
+    </div>
+    <div class="error" id="error" hidden></div>
+
+    <div class="profile" id="profile" hidden>
+      <div class="profile-header">
+        <img id="avatar" src="" alt="Avatar" />
+        <div class="profile-info">
+          <h2 id="name"></h2>
+          <p id="username"></p>
+          <p id="bio" class="bio"></p>
+          <a id="blog" href="#" target="_blank" rel="noopener" hidden>
+            <i class="fas fa-globe"></i> Sitio web
+          </a>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value" id="followers">0</span>
+          <span class="stat-label">Followers</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="following">0</span>
+          <span class="stat-label">Following</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="repos">0</span>
+          <span class="stat-label">Repos</span>
+        </div>
+      </div>
+
+      <div class="details">
+        <span><i class="fas fa-map-marker-alt"></i> <span id="location"></span></span>
+        <span><i class="fas fa-briefcase"></i> <span id="company"></span></span>
+        <span><i class="fas fa-calendar"></i> Desde <span id="joined"></span></span>
+      </div>
+    </div>
+
+    <h3 class="repos-title" id="reposTitle" hidden>Repos más populares</h3>
+    <div class="repos" id="repos"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>   
