@@ -1,13 +1,262 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-   <link href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic" rel="stylesheet" />
-   <link rel="stylesheet" href="style.css">   
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100 Days of Code – Steve</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --primary: #6366f1;
+      --primary-hover: #4f46e5;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border: #334155;
+      --radius: 12px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 3rem 2rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      animation: fadeIn 0.6s ease both;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+
+    header a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    header a:hover { text-decoration: underline; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      text-decoration: none;
+      color: var(--text);
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+      box-shadow: 0 8px 30px rgba(99, 102, 241, 0.2);
+    }
+
+    .card .num {
+      font-size: 0.75rem;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin: 0.4rem 0 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .card .tag {
+      display: inline-block;
+      margin-top: 0.8rem;
+      font-size: 0.7rem;
+      background: rgba(99, 102, 241, 0.15);
+      color: var(--primary);
+      padding: 0.2rem 0.6rem;
+      border-radius: 20px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 480px) {
+      .grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.8rem; }
+    }
+  </style>
 </head>
 <body>
-    <h1>Hi, i started VS Studio--> Downloaded Live Server--> then Google fonts--> poppins idk what that is but seems important</h1>
+  <div class="container">
+    <header>
+      <h1>100 Days of Code</h1>
+      <p>19 proyectos · HTML / CSS / JS vanilla</p>
+      <p><a href="https://github.com/Steve-pa1998/100-days-of-code" target="_blank"><i class="fab fa-github"></i> Ver en GitHub</a></p>
+    </header>
+
+    <div class="grid">
+      <a href="contact-form/" class="card">
+        <span class="num">#09</span>
+        <h3>Contact Form</h3>
+        <p>Grid responsive, CSS variables, @keyframes</p>
+        <span class="tag">HTML + CSS</span>
+      </a>
+
+      <a href="pricing-cards/" class="card">
+        <span class="num">#10</span>
+        <h3>Pricing Cards</h3>
+        <p>3 planes, card destacada, hover effects</p>
+        <span class="tag">HTML + CSS</span>
+      </a>
+
+      <a href="team-members/" class="card">
+        <span class="num">#11</span>
+        <h3>Team Members</h3>
+        <p>Grid 4→2→1, avatares, redes sociales</p>
+        <span class="tag">HTML + CSS</span>
+      </a>
+
+      <a href="recipe-finder/" class="card">
+        <span class="num">#12</span>
+        <h3>Recipe Finder</h3>
+        <p>MealDB API, fetch, async/await, grid</p>
+        <span class="tag">JS + API</span>
+      </a>
+
+      <a href="currency-converter/" class="card">
+        <span class="num">#13</span>
+        <h3>Currency Converter</h3>
+        <p>Open Exchange Rates, swap, toLocaleString</p>
+        <span class="tag">JS + API</span>
+      </a>
+
+      <a href="github-user-finder/" class="card">
+        <span class="num">#14</span>
+        <h3>GitHub User Finder</h3>
+        <p>GitHub API, 404 handling, repos por stars</p>
+        <span class="tag">JS + API</span>
+      </a>
+
+      <a href="custom-404/" class="card">
+        <span class="num">#15</span>
+        <h3>Custom 404</h3>
+        <p>Glitch effect, clip-path, partículas</p>
+        <span class="tag">CSS</span>
+      </a>
+
+      <a href="newsletter-signup/" class="card">
+        <span class="num">#16</span>
+        <h3>Newsletter Signup</h3>
+        <p>Validación regex, estados, feedback</p>
+        <span class="tag">JS + CSS</span>
+      </a>
+
+      <a href="coming-soon/" class="card">
+        <span class="num">#17</span>
+        <h3>Coming Soon</h3>
+        <p>Countdown en tiempo real, setInterval</p>
+        <span class="tag">JS + CSS</span>
+      </a>
+
+      <a href="contact-page/" class="card">
+        <span class="num">#18</span>
+        <h3>Contact Page</h3>
+        <p>Validación en vivo, blur/input, regex</p>
+        <span class="tag">JS + CSS</span>
+      </a>
+
+      <a href="scroll-progress/" class="card">
+        <span class="num">#19</span>
+        <h3>Scroll Progress</h3>
+        <p>Barra fixed, rAF throttling, back-to-top</p>
+        <span class="tag">JS + CSS</span>
+      </a>
+
+      <a href="quiz-game/" class="card">
+        <span class="num">#01</span>
+        <h3>Quiz Game</h3>
+        <p>DOM, arrays, forEach, setTimeout</p>
+        <span class="tag">JS</span>
+      </a>
+
+      <a href="color-palette/" class="card">
+        <span class="num">#02</span>
+        <h3>Color Palette</h3>
+        <p>Math.random, hex, clipboard, delegation</p>
+        <span class="tag">JS</span>
+      </a>
+
+      <a href="kanban-board/" class="card">
+        <span class="num">#03</span>
+        <h3>Kanban Board</h3>
+        <p>HTML5 Drag & Drop API</p>
+        <span class="tag">JS</span>
+      </a>
+
+      <a href="expense-tracker/" class="card">
+        <span class="num">#04</span>
+        <h3>Expense Tracker</h3>
+        <p>LocalStorage, reduce, filter, CRUD</p>
+        <span class="tag">JS</span>
+      </a>
+
+      <a href="bookmark-saver/" class="card">
+        <span class="num">#05</span>
+        <h3>Bookmark Saver</h3>
+        <p>Validación, LocalStorage, CRUD</p>
+        <span class="tag">JS</span>
+      </a>
+
+      <a href="form-validator/" class="card">
+        <span class="num">#06</span>
+        <h3>Form Validator</h3>
+        <p>Regex, parentElement, cadena</p>
+        <span class="tag">JS</span>
+      </a>
+
+      <a href="password-generator/" class="card">
+        <span class="num">#07</span>
+        <h3>Password Generator</h3>
+        <p>CSS variables, regex, slider</p>
+        <span class="tag">JS</span>
+      </a>
+
+      <a href="todo-app/" class="card">
+        <span class="num">#08</span>
+        <h3>To-Do App</h3>
+        <p>switch, map, data-attributes</p>
+        <span class="tag">JS</span>
+      </a>
+    </div>
+  </div>
 </body>
-</html>
+</html>   
