@@ -1,7 +1,6 @@
 const form = document.getElementById('contactForm');
 const successMsg = document.getElementById('successMsg');
 
-// Campos y sus validaciones
 const fields = {
   nombre: {
     el: document.getElementById('nombre'),
@@ -26,7 +25,7 @@ const fields = {
     el: document.getElementById('telefono'),
     errorEl: document.getElementById('telefonoError'),
     validate(value) {
-      if (!value.trim()) return ''; // opcional
+      if (!value.trim()) return '';
       if (!/^\+?[\d\s\-]{7,15}$/.test(value)) return 'Teléfono inválido (7-15 dígitos).';
       return '';
     }
@@ -51,11 +50,9 @@ const fields = {
   }
 };
 
-// Validar un campo y aplicar estilos
 function validateField(key) {
   const field = fields[key];
   const error = field.validate(field.el.value);
-
   field.el.classList.remove('valid', 'invalid');
 
   if (error) {
@@ -69,17 +66,14 @@ function validateField(key) {
   }
 }
 
-// Validar en vivo (al salir del campo)
 Object.keys(fields).forEach((key) => {
   fields[key].el.addEventListener('blur', () => validateField(key));
-  // Limpiar error al escribir
   fields[key].el.addEventListener('input', () => {
     fields[key].el.classList.remove('invalid');
     fields[key].errorEl.textContent = '';
   });
 });
 
-// Submit
 form.addEventListener('submit', (e) => {
   e.preventDefault();
   successMsg.hidden = true;
@@ -90,7 +84,6 @@ form.addEventListener('submit', (e) => {
   });
 
   if (allValid) {
-    // Aquí iría el fetch al backend
     successMsg.hidden = false;
     form.reset();
     Object.values(fields).forEach((f) => {

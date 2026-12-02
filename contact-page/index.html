@@ -3,30 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact Page</title>
+  <title>Contacto – Steve Bautista</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 </head>
 <body>
   <main class="container">
     <div class="info-panel">
-      <h1>Contacto</h1>
-      <p class="subtitle">¿Tienes un proyecto en mente? Escríbenos.</p>
+      <img src="avatar.jpg" alt="Steve Bautista" class="avatar" />
+      <h1>Steve Bautista</h1>
+      <p class="subtitle">Software Developer · CDMX</p>
 
       <ul class="info-list">
         <li>
           <i class="fas fa-map-marker-alt icon"></i>
-          <span>Av. Reforma 123, CDMX</span>
+          <span>CDMX, Mexico</span>
         </li>
         <li>
           <i class="fas fa-envelope icon"></i>
-          <span>hola@ejemplo.com</span>
+          <span>elbusk.ops@gmail.com</span>
         </li>
         <li>
           <i class="fas fa-phone icon"></i>
-          <span>+52 55 1234 5678</span>
+          <span>+52 227 125 2522</span>
         </li>
       </ul>
+
+      <a href="https://github.com/Steve-pa1998" target="_blank" class="github-link">
+        <i class="fab fa-github"></i> github.com/Steve-pa1998
+      </a>
     </div>
 
     <form class="form-panel" id="contactForm" novalidate>
@@ -68,7 +74,7 @@
 
       <div class="success-msg" id="successMsg" hidden>
         <i class="fas fa-check-circle"></i>
-        ¡Mensaje enviado con éxito! Te responderemos pronto.
+        ¡Mensaje enviado! Te responderé pronto.
       </div>
     </form>
   </main>
